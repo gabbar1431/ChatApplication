@@ -1,7 +1,6 @@
 ﻿# ChatApplication
 # ✨ Full Stack Realtime Chat App ✨
 
-![Demo App](/frontend/public/screenshot-for-readme.png)
 
 Highlights:
 
@@ -39,3 +38,4 @@ npm run build
 ```shell
 npm start
 ```
+
